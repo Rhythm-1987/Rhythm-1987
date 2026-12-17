@@ -6,7 +6,7 @@
 <text x="42" y="88" font-size="15" fill="#f2f6f9" font-weight="600" text-anchor="start" letter-spacing="0" >B.Tech Bioinformatics Student</text>
 <text x="42" y="110" font-size="12.5" fill="#8b97a5" font-weight="400" text-anchor="start" letter-spacing="0" >Building reproducible genomic pipelines, structural modeling workflows and</text>
 <text x="42" y="127" font-size="12.5" fill="#8b97a5" font-weight="400" text-anchor="start" letter-spacing="0" >machine-learning tools for biological data discovery.</text>
-<text x="540" y="74" font-size="30" fill="#f2f6f9" font-weight="700" text-anchor="start" letter-spacing="0" >100</text>
+<text x="540" y="74" font-size="30" fill="#f2f6f9" font-weight="700" text-anchor="start" letter-spacing="0" >101</text>
 <text x="540" y="94" font-size="10" fill="#8b97a5" font-weight="600" text-anchor="start" letter-spacing="1.8" >CONTRIBS</text>
 <line x1="612" y1="40" x2="612" y2="92" stroke="#ffffff" stroke-opacity=".09"/>
 <text x="626" y="74" font-size="30" fill="#f2f6f9" font-weight="700" text-anchor="start" letter-spacing="0" >1d</text>
@@ -23,34 +23,30 @@
 <line x1="40" y1="140" x2="960" y2="140" stroke="#ffffff" stroke-opacity=".09"/>
 <rect x="40" y="168" width="3" height="18" fill="#7cc4ee"/>
 <text x="54" y="182" font-size="14.5" fill="#f2f6f9" font-weight="600" text-anchor="start" letter-spacing="0" >Programming</text>
-<text x="206" y="182" font-size="12" fill="#cfe0ee" font-weight="400" text-anchor="start" letter-spacing="0" >Python · R · Bash · C++ · SQL · Perl · JavaScript</text>
+<text x="206" y="182" font-size="12" fill="#cfe0ee" font-weight="400" text-anchor="start" letter-spacing="0" >Python · R · C++ · JavaScript</text>
 <line x1="40" y1="196" x2="625" y2="196" stroke="#ffffff" stroke-opacity=".09"/>
 <rect x="40" y="206" width="3" height="18" fill="#4f9fd6"/>
-<text x="54" y="220" font-size="14.5" fill="#f2f6f9" font-weight="600" text-anchor="start" letter-spacing="0" >Genomics &amp; NGS</text>
-<text x="206" y="220" font-size="12" fill="#cfe0ee" font-weight="400" text-anchor="start" letter-spacing="0" >BLAST · BWA · Bowtie2 · SAMtools · GATK · FastQC · Bioconductor</text>
+<text x="54" y="220" font-size="14.5" fill="#f2f6f9" font-weight="600" text-anchor="start" letter-spacing="0" >Structural Bio</text>
+<text x="206" y="220" font-size="12" fill="#cfe0ee" font-weight="400" text-anchor="start" letter-spacing="0" >PyMOL</text>
 <line x1="40" y1="234" x2="625" y2="234" stroke="#ffffff" stroke-opacity=".09"/>
 <rect x="40" y="244" width="3" height="18" fill="#7cc4ee"/>
-<text x="54" y="258" font-size="14.5" fill="#f2f6f9" font-weight="600" text-anchor="start" letter-spacing="0" >Structural Bio</text>
-<text x="206" y="258" font-size="12" fill="#cfe0ee" font-weight="400" text-anchor="start" letter-spacing="0" >PyMOL · AutoDock Vina · GROMACS · AlphaFold · RDKit · ChimeraX</text>
+<text x="54" y="258" font-size="14.5" fill="#f2f6f9" font-weight="600" text-anchor="start" letter-spacing="0" >Stats &amp; ML</text>
+<text x="206" y="258" font-size="12" fill="#cfe0ee" font-weight="400" text-anchor="start" letter-spacing="0" >Pandas · NumPy · SciPy · DESeq2</text>
 <line x1="40" y1="272" x2="625" y2="272" stroke="#ffffff" stroke-opacity=".09"/>
 <rect x="40" y="282" width="3" height="18" fill="#4f9fd6"/>
-<text x="54" y="296" font-size="14.5" fill="#f2f6f9" font-weight="600" text-anchor="start" letter-spacing="0" >Stats &amp; ML</text>
-<text x="206" y="296" font-size="12" fill="#cfe0ee" font-weight="400" text-anchor="start" letter-spacing="0" >Scikit-learn · PyTorch · Pandas · NumPy · SciPy · DESeq2</text>
+<text x="54" y="296" font-size="14.5" fill="#f2f6f9" font-weight="600" text-anchor="start" letter-spacing="0" >Databases &amp; APIs</text>
+<text x="206" y="296" font-size="12" fill="#cfe0ee" font-weight="400" text-anchor="start" letter-spacing="0" >Biopython · REST</text>
 <line x1="40" y1="310" x2="625" y2="310" stroke="#ffffff" stroke-opacity=".09"/>
 <rect x="40" y="320" width="3" height="18" fill="#7cc4ee"/>
-<text x="54" y="334" font-size="14.5" fill="#f2f6f9" font-weight="600" text-anchor="start" letter-spacing="0" >Databases &amp; APIs</text>
-<text x="206" y="334" font-size="12" fill="#cfe0ee" font-weight="400" text-anchor="start" letter-spacing="0" >NCBI Entrez · UniProt · RCSB PDB · Ensembl · KEGG · Biopython · REST</text>
-<line x1="40" y1="348" x2="625" y2="348" stroke="#ffffff" stroke-opacity=".09"/>
-<rect x="40" y="358" width="3" height="18" fill="#4f9fd6"/>
-<text x="54" y="372" font-size="14.5" fill="#f2f6f9" font-weight="600" text-anchor="start" letter-spacing="0" >Workflow &amp; Cloud</text>
-<text x="206" y="372" font-size="12" fill="#cfe0ee" font-weight="400" text-anchor="start" letter-spacing="0" >Nextflow · Snakemake · Docker · Git · GitHub Actions · Linux / HPC</text>
+<text x="54" y="334" font-size="14.5" fill="#f2f6f9" font-weight="600" text-anchor="start" letter-spacing="0" >Workflow &amp; Cloud</text>
+<text x="206" y="334" font-size="12" fill="#cfe0ee" font-weight="400" text-anchor="start" letter-spacing="0" >Nextflow · Linux / HPC</text>
 <line x1="645" y1="160" x2="645" y2="372" stroke="#ffffff" stroke-opacity=".09"/>
 <text x="668" y="166" font-size="11" fill="#7cc4ee" font-weight="700" text-anchor="start" letter-spacing="2.2" >12-MONTH VELOCITY</text>
 <text x="960" y="166" font-size="10.5" fill="#8b97a5" font-weight="400" text-anchor="end" letter-spacing="0" >24 active days</text>
-<path d="M668.0,232.6 C672.4,232.6 685.7,230.7 694.5,232.6 C703.4,234.5 712.2,242.1 721.1,244.0 C729.9,245.9 738.8,245.1 747.6,244.0 C756.5,242.9 765.3,242.4 774.2,237.5 C783.0,232.6 791.9,218.3 800.7,214.8 C809.6,211.2 818.4,215.0 827.3,216.4 C836.1,217.7 845.0,218.3 853.8,222.9 C862.7,227.5 871.5,241.0 880.4,244.0 C889.2,247.0 898.1,240.8 906.9,240.8 C915.8,240.8 924.6,252.1 933.5,244.0 C942.3,235.9 955.6,200.7 960.0,192.0 L960,244 L668,244 Z" fill="url(#a)"/>
-<path d="M668.0,232.6 C672.4,232.6 685.7,230.7 694.5,232.6 C703.4,234.5 712.2,242.1 721.1,244.0 C729.9,245.9 738.8,245.1 747.6,244.0 C756.5,242.9 765.3,242.4 774.2,237.5 C783.0,232.6 791.9,218.3 800.7,214.8 C809.6,211.2 818.4,215.0 827.3,216.4 C836.1,217.7 845.0,218.3 853.8,222.9 C862.7,227.5 871.5,241.0 880.4,244.0 C889.2,247.0 898.1,240.8 906.9,240.8 C915.8,240.8 924.6,252.1 933.5,244.0 C942.3,235.9 955.6,200.7 960.0,192.0" fill="none" stroke="#d4ebf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M668.0,233.0 C672.4,233.0 685.7,231.1 694.5,233.0 C703.4,234.8 712.2,242.2 721.1,244.0 C729.9,245.8 738.8,245.1 747.6,244.0 C756.5,242.9 765.3,242.4 774.2,237.7 C783.0,233.0 791.9,219.1 800.7,215.6 C809.6,212.2 818.4,215.9 827.3,217.2 C836.1,218.5 845.0,219.1 853.8,223.5 C862.7,228.0 871.5,241.1 880.4,244.0 C889.2,246.9 898.1,240.8 906.9,240.8 C915.8,240.8 924.6,252.1 933.5,244.0 C942.3,235.9 955.6,200.7 960.0,192.0 L960,244 L668,244 Z" fill="url(#a)"/>
+<path d="M668.0,233.0 C672.4,233.0 685.7,231.1 694.5,233.0 C703.4,234.8 712.2,242.2 721.1,244.0 C729.9,245.8 738.8,245.1 747.6,244.0 C756.5,242.9 765.3,242.4 774.2,237.7 C783.0,233.0 791.9,219.1 800.7,215.6 C809.6,212.2 818.4,215.9 827.3,217.2 C836.1,218.5 845.0,219.1 853.8,223.5 C862.7,228.0 871.5,241.1 880.4,244.0 C889.2,246.9 898.1,240.8 906.9,240.8 C915.8,240.8 924.6,252.1 933.5,244.0 C942.3,235.9 955.6,200.7 960.0,192.0" fill="none" stroke="#d4ebf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 <circle class="pk" cx="960.0" cy="192.0" r="3" fill="#ffffff" filter="url(#g)"/>
-<text x="960.0" y="182.0" font-size="10.5" fill="#f2f6f9" font-weight="600" text-anchor="middle" letter-spacing="0" >32</text>
+<text x="960.0" y="182.0" font-size="10.5" fill="#f2f6f9" font-weight="600" text-anchor="middle" letter-spacing="0" >33</text>
 <text x="668.0" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="start" letter-spacing="0" >Jan</text>
 <text x="800.7272727272727" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="middle" letter-spacing="0" >Jun</text>
 <text x="960.0" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="end" letter-spacing="0" >Dec</text>
