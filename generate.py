@@ -8,12 +8,11 @@ from xml.sax.saxutils import escape
 # ============ EDIT ME ============
 NAME, ROLE = "Rhythm", "B.Tech Bioinformatics Student"
 TAGLINE = "Building reproducible genomic pipelines, structural modeling workflows and machine-learning tools for biological data discovery."
-SKILLS = [("Programming", "Python · R · Bash · C++ · SQL · Perl · JavaScript"),
-          ("Genomics & NGS", "BLAST · BWA · Bowtie2 · SAMtools · GATK · FastQC · Bioconductor"),
-          ("Structural Bio", "PyMOL · AutoDock Vina · GROMACS · AlphaFold · RDKit · ChimeraX"),
-          ("Stats & ML", "Scikit-learn · PyTorch · Pandas · NumPy · SciPy · DESeq2"),
-          ("Databases & APIs", "NCBI Entrez · UniProt · RCSB PDB · Ensembl · KEGG · Biopython · REST"),
-          ("Workflow & Cloud", "Nextflow · Snakemake · Docker · Git · GitHub Actions · Linux / HPC")]
+SKILLS = [("Programming", "Python · R · C++ · JavaScript"),
+          ("Structural Bio", "PyMOL"),
+          ("Stats & ML", "Pandas · NumPy · SciPy · DESeq2"),
+          ("Databases & APIs", "Biopython · REST"),
+          ("Workflow & Cloud", "Nextflow · Linux / HPC")]
 # public repos only: (repo, short description)
 FEATURED = [("cell-city", "Interactive educational visualization of cellular functions and biological information flow."),
             ("CogniTrack", "Biothon 2026 hackathon project.")]
