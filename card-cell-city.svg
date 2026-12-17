@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 150" width="450" height="150" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">
+<rect x=".5" y=".5" width="449" height="149" rx="12" fill="#0B2A20" stroke="#C6A45C" stroke-opacity=".6"/>
+<rect x="20" y="24" width="3" height="20" fill="#D4AF37"/>
+<text x="32" y="40" font-size="19" fill="#F2EBDD" font-weight="700" text-anchor="start" letter-spacing="0" >cell-city</text>
+<text x="24" y="72" font-size="13" fill="#E8D8A8" font-weight="400" text-anchor="start" letter-spacing="0" >Interactive educational visualization of cellular</text>
+<text x="24" y="92" font-size="13" fill="#E8D8A8" font-weight="400" text-anchor="start" letter-spacing="0" >functions and biological information flow.</text>
+<circle cx="28" cy="124" r="5" fill="#5fd6a0"/>
+<text x="40" y="128" font-size="12" fill="#7fa595" font-weight="400" text-anchor="start" letter-spacing="0" >JavaScript</text>
+<text x="150" y="128" font-size="12" fill="#D4AF37" font-weight="400" text-anchor="start" letter-spacing="0" >★ 0</text>
+<text x="426" y="128" font-size="11" fill="#C6A45C" font-weight="700" text-anchor="end" letter-spacing="1.5" >OPEN REPO →</text></svg>
