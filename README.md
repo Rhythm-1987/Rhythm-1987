@@ -1,1 +1,1 @@
-<img src="./banner.webp" width="100%" alt="Glowing green strands"/>
+<img src="./rhythm-banner.gif" width="100%" alt="Glowing green strands"/>
