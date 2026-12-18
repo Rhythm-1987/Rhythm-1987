@@ -54,7 +54,7 @@
 <rect x="668.0" y="306" width="133.8" height="8" rx="2" fill="#6ec0ee"/>
 <rect x="803.8" y="306" width="66.1" height="8" rx="2" fill="#cde6f5"/>
 <rect x="871.9" y="306" width="54.4" height="8" rx="2" fill="#4f86c6"/>
-<rect x="928.4" y="306" width="29.5" height="8" rx="2" fill="#8fb4e8"/>
+<rect x="928.3" y="306" width="29.6" height="8" rx="2" fill="#8fb4e8"/>
 <rect x="959.9" y="306" width="1.0" height="8" rx="2" fill="#5b6b80"/>
 <circle cx="672" cy="330" r="3.5" fill="#6ec0ee"/>
 <text x="681" y="334" font-size="11.5" fill="#cfe0ee" font-weight="400" text-anchor="start" letter-spacing="0" >JavaScript 46.5%</text>
@@ -452,6 +452,7 @@
 <rect x="942.2" y="500.1" width="14.4" height="14.4" rx="3" fill="#252d37"/>
 <rect x="942.2" y="517.4" width="14.4" height="14.4" rx="3" fill="#e8f6ff" class="tw" style="animation-delay:1.76s" filter="url(#g2)"/>
 <rect class="tw" style="animation-delay:1.76s" x="937.2" y="524.0" width="24.4" height="1.2" rx=".6" fill="#ffffff" fill-opacity=".85"/>
+<rect x="942.2" y="534.8" width="14.4" height="14.4" rx="3" fill="#252d37"/>
 <text x="811" y="414" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="end" letter-spacing="0" >Less</text>
 <rect x="819" y="404" width="12" height="12" rx="3" fill="#252d37"/>
 <rect x="836" y="404" width="12" height="12" rx="3" fill="#3f6384"/>
