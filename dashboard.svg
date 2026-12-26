@@ -6,7 +6,7 @@
 <text x="42" y="88" font-size="15" fill="#f2f6f9" font-weight="600" text-anchor="start" letter-spacing="0" >B.Tech Bioinformatics Student</text>
 <text x="42" y="110" font-size="12.5" fill="#8b97a5" font-weight="400" text-anchor="start" letter-spacing="0" >Building reproducible genomic pipelines, structural modeling workflows and</text>
 <text x="42" y="127" font-size="12.5" fill="#8b97a5" font-weight="400" text-anchor="start" letter-spacing="0" >machine-learning tools for biological data discovery.</text>
-<text x="540" y="74" font-size="30" fill="#f2f6f9" font-weight="700" text-anchor="start" letter-spacing="0" >89</text>
+<text x="540" y="74" font-size="30" fill="#f2f6f9" font-weight="700" text-anchor="start" letter-spacing="0" >90</text>
 <text x="540" y="94" font-size="10" fill="#8b97a5" font-weight="600" text-anchor="start" letter-spacing="1.8" >CONTRIBS</text>
 <line x1="612" y1="40" x2="612" y2="92" stroke="#ffffff" stroke-opacity=".09"/>
 <text x="626" y="74" font-size="30" fill="#f2f6f9" font-weight="700" text-anchor="start" letter-spacing="0" >1d</text>
@@ -55,10 +55,10 @@
 <line x1="645" y1="160" x2="645" y2="372" stroke="#ffffff" stroke-opacity=".09"/>
 <text x="668" y="166" font-size="11" fill="#7cc4ee" font-weight="700" text-anchor="start" letter-spacing="2.2" >12-MONTH VELOCITY</text>
 <text x="960" y="166" font-size="10.5" fill="#8b97a5" font-weight="400" text-anchor="end" letter-spacing="0" >21 active days</text>
-<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,245.0 747.6,244.0 C756.5,243.0 765.3,242.5 774.2,238.1 C783.0,233.6 791.9,220.5 800.7,217.3 C809.6,214.0 818.4,217.5 827.3,218.7 C836.1,220.0 845.0,220.5 853.8,224.7 C862.7,228.9 871.5,241.3 880.4,244.0 C889.2,246.7 898.1,241.0 906.9,241.0 C915.8,241.0 924.6,252.2 933.5,244.0 C942.3,235.8 955.6,200.7 960.0,192.0 L960,244 L668,244 Z" fill="url(#a)"/>
-<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,245.0 747.6,244.0 C756.5,243.0 765.3,242.5 774.2,238.1 C783.0,233.6 791.9,220.5 800.7,217.3 C809.6,214.0 818.4,217.5 827.3,218.7 C836.1,220.0 845.0,220.5 853.8,224.7 C862.7,228.9 871.5,241.3 880.4,244.0 C889.2,246.7 898.1,241.0 906.9,241.0 C915.8,241.0 924.6,252.2 933.5,244.0 C942.3,235.8 955.6,200.7 960.0,192.0" fill="none" stroke="#d4ebf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,245.0 747.6,244.0 C756.5,243.0 765.3,242.6 774.2,238.2 C783.0,233.9 791.9,221.1 800.7,218.0 C809.6,214.9 818.4,218.2 827.3,219.4 C836.1,220.6 845.0,221.1 853.8,225.2 C862.7,229.3 871.5,241.4 880.4,244.0 C889.2,246.6 898.1,241.1 906.9,241.1 C915.8,241.1 924.6,252.2 933.5,244.0 C942.3,235.8 955.6,200.7 960.0,192.0 L960,244 L668,244 Z" fill="url(#a)"/>
+<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,245.0 747.6,244.0 C756.5,243.0 765.3,242.6 774.2,238.2 C783.0,233.9 791.9,221.1 800.7,218.0 C809.6,214.9 818.4,218.2 827.3,219.4 C836.1,220.6 845.0,221.1 853.8,225.2 C862.7,229.3 871.5,241.4 880.4,244.0 C889.2,246.6 898.1,241.1 906.9,241.1 C915.8,241.1 924.6,252.2 933.5,244.0 C942.3,235.8 955.6,200.7 960.0,192.0" fill="none" stroke="#d4ebf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 <circle class="pk" cx="960.0" cy="192.0" r="3" fill="#ffffff" filter="url(#g)"/>
-<text x="960.0" y="182.0" font-size="10.5" fill="#f2f6f9" font-weight="600" text-anchor="middle" letter-spacing="0" >35</text>
+<text x="960.0" y="182.0" font-size="10.5" fill="#f2f6f9" font-weight="600" text-anchor="middle" letter-spacing="0" >36</text>
 <text x="668.0" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="start" letter-spacing="0" >Jan</text>
 <text x="800.7272727272727" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="middle" letter-spacing="0" >Jun</text>
 <text x="960.0" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="end" letter-spacing="0" >Dec</text>
@@ -465,7 +465,7 @@
 <rect x="942.2" y="500.1" width="14.4" height="14.4" rx="3" fill="#252d37"/>
 <rect x="942.2" y="517.4" width="14.4" height="14.4" rx="3" fill="#252d37"/>
 <rect x="942.2" y="534.8" width="14.4" height="14.4" rx="3" fill="#252d37"/>
-<rect x="942.2" y="552.1" width="14.4" height="14.4" rx="3" fill="#5aa6dc" class="tw" style="animation-delay:2.50s"/>
+<rect x="942.2" y="552.1" width="14.4" height="14.4" rx="3" fill="#b4dcf3" class="tw" style="animation-delay:2.50s" filter="url(#g2)"/>
 <text x="811" y="414" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="end" letter-spacing="0" >Less</text>
 <rect x="819" y="404" width="12" height="12" rx="3" fill="#252d37"/>
 <rect x="836" y="404" width="12" height="12" rx="3" fill="#3f6384"/>
