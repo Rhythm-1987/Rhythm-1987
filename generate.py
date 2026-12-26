@@ -7,7 +7,7 @@ from xml.sax.saxutils import escape
 
 # ============ EDIT ME ============
 NAME, ROLE = "Rhythm", "B.Tech Bioinformatics Student"
-TAGLINE = "Building reproducible genomic pipelines, structural modeling workflows and machine-learning tools for biological data discovery."
+TAGLINE = "Building interactive biology tools and data-driven web apps."
 SKILLS = [("Programming", "Python · R · C · Java · JavaScript · Bash"),
           ("Sequence Analysis", "BLAST · Clustal Omega · EMBOSS · InterProScan"),
           ("Bio Databases", "NCBI · UniProt · PDB · KEGG · Pfam · ClinVar"),
