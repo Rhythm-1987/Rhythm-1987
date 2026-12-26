@@ -6,8 +6,7 @@
 <a href="https://github.com/Rhythm-1987/CogniTrack"><img src="./card-CogniTrack.svg" width="100%" alt="CogniTrack"/></a>
 
 <p align="center">
-  More: <a href="https://github.com/Rhythm-1987/Library-Management-System-Java">Library-Management-System-Java</a> ·
-  <a href="https://github.com/Rhythm-1987/Python_TuteDude">Python_TuteDude</a>
+  More: <a href="https://github.com/Rhythm-1987/Library-Management-System-Java">Library-Management-System-Java</a>
 </p>
 
 <img src="./rhythm-strip.gif" width="100%" alt=""/>

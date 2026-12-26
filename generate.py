@@ -15,7 +15,7 @@ SKILLS = [("Programming", "Python · R · C++ · JavaScript"),
           ("Workflow & Cloud", "Nextflow · Linux / HPC")]
 # public repos only: (repo, short description)
 FEATURED = [("cell-city", "Interactive educational visualization of cellular functions and biological information flow."),
-            ("CogniTrack", "Biothon 2026 hackathon project.")]
+            ("CogniTrack", "Five short cognitive tasks scored into an explainable dashboard, built with Flask. Biothon 2026.")]
 # =================================
 
 USER = os.environ.get("USERNAME", "Rhythm-1987")
