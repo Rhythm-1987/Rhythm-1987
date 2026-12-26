@@ -8,14 +8,35 @@ from xml.sax.saxutils import escape
 # ============ EDIT ME ============
 NAME, ROLE = "Rhythm", "B.Tech Bioinformatics Student"
 TAGLINE = "Building reproducible genomic pipelines, structural modeling workflows and machine-learning tools for biological data discovery."
-SKILLS = [("Programming", "Python · R · C++ · JavaScript"),
-          ("Structural Bio", "PyMOL"),
-          ("Stats & ML", "Pandas · NumPy · SciPy · DESeq2"),
-          ("Databases & APIs", "Biopython · REST"),
-          ("Workflow & Cloud", "Nextflow · Linux / HPC")]
+SKILLS = [("Programming", "Python · R · C · Java · JavaScript · Bash"),
+          ("Sequence Analysis", "BLAST · Clustal Omega · EMBOSS · InterProScan"),
+          ("Bio Databases", "NCBI · UniProt · PDB · KEGG · Pfam · ClinVar"),
+          ("Structural Bio", "PyMOL · SCOP · CATH"),
+          ("Molecular Bio Lab", "PCR · Gel electrophoresis · DNA/RNA extraction · Cloning"),
+          ("Stats & ML", "Pandas · NumPy · Matplotlib · scikit-learn · DESeq2"),
+          ("Web & Data", "HTML5 · CSS3 · Bootstrap · Flask · SQL · PL/SQL · REST"),
+          ("Linux & Shell", "Linux · Bash scripting · grep · awk")]
 # public repos only: (repo, short description)
 FEATURED = [("cell-city", "Interactive educational visualization of cellular functions and biological information flow."),
-            ("CogniTrack", "Five short cognitive tasks scored into an explainable dashboard, built with Flask. Biothon 2026.")]
+            ("CogniTrack", "Five short cognitive tasks scored into an explainable dashboard, built with Flask. Biothon 2026 finalist.")]
+ACHIEVEMENTS = [("Finalist, Biothon 2026", "National-level bio-hackathon · Team CogniTrack · Jul 2026"),
+                ("1st place, Out of the Box", "eMUlate 2026, Marwadi University · Feb 2026"),
+                ("2nd place, Codon Bingo", "eMUlate 2026, Marwadi University · Feb 2026")]
+# (course, issuer, date)
+CERTS = [("Data Fundamentals", "IBM SkillsBuild", "Nov 2026"),
+         ("Information Technology Fundamentals", "IBM SkillsBuild", "Nov 2026"),
+         ("Introduction to HTML", "Simplilearn SkillUp", "Oct 2026"),
+         ("Introduction to Python", "Infosys Springboard", "Oct 2026"),
+         ("Web Development for Beginners", "Simplilearn SkillUp", "Oct 2026"),
+         ("The Metagenomics Revolution", "OpenLearn", "Oct 2026"),
+         ("What Do Genes Do?", "OpenLearn", "Oct 2026"),
+         ("What Is the Genome Made Of?", "OpenLearn", "Sep 2026"),
+         ("Linux Essentials", "Cisco Networking Academy", "Apr 2026"),
+         ("Gemini Certified Student", "Google for Education", "Feb 2026"),
+         ("Data Science Mentorship Program", "Launched Global", "")]
+COURSEWORK = [("Sem 1", "Fundamentals of Biology · Biological Databases · Computer Programming (C) · Calculus · Electronics & Instrumentation"),
+              ("Sem 2", "Molecular Biology & rDNA Technology · Analytical Bioinformatics · Bash Scripting · OOP (Java) · Linear Algebra"),
+              ("Sem 3", "Biomolecular Sequence & Structure Analysis · Data Structures · DBMS · Web Technology · Python · Probability & Statistics")]
 # =================================
 
 USER = os.environ.get("USERNAME", "Rhythm-1987")
@@ -87,9 +108,9 @@ def dashboard(days, prs, nrepos, stars, langs):
     o.append(f'<line x1="40" y1="140" x2="{W-40}" y2="140" {HAIR}/>')
     # skills (left) -- rows span the same height as the right panel
     for i, (k, v) in enumerate(SKILLS):
-        y = 182 + i * 38
-        o += [f'<rect x="40" y="{y-14}" width="3" height="18" fill="{METAL if i%2==0 else GREEN}"/>', t(54, y, k, 14.5, IVORY, "600"), t(206, y, v, 12, CHAMP)]
-        if i < len(SKILLS) - 1: o.append(f'<line x1="40" y1="{y+14}" x2="625" y2="{y+14}" {HAIR}/>')
+        y = 178 + i * 26.5
+        o += [f'<rect x="40" y="{y-12}" width="3" height="15" fill="{METAL if i%2==0 else GREEN}"/>', t(54, y, k, 13.5, IVORY, "600"), t(206, y, v, 12, CHAMP)]
+        if i < len(SKILLS) - 1: o.append(f'<line x1="40" y1="{y+9}" x2="625" y2="{y+9}" {HAIR}/>')
     o.append(f'<line x1="645" y1="160" x2="645" y2="372" {HAIR}/>')
     # velocity (right)
     RX0, RX1 = 668, 960
@@ -149,11 +170,28 @@ def card(repo, desc, lang, stars):
          f'<line x1="40" y1="{H-1}" x2="{W-40}" y2="{H-1}" {HAIR}/>']
     return "\n".join(o) + "</svg>"
 
+def credentials():
+    W, H = 1000, 412
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="{SANS}">',
+         f'<rect width="{W}" height="{H}" fill="{BG}"/>', t(40, 34, "ACHIEVEMENTS", 11, METAL, "700", ls=2.2)]
+    for i, (k, v) in enumerate(ACHIEVEMENTS):
+        y = 68 + i * 56
+        o += [f'<rect x="40" y="{y-14}" width="3" height="38" fill="{METAL if i%2==0 else GREEN}"/>', t(56, y, k, 16, IVORY, "700"), t(56, y+20, v, 12, CHAMP)]
+    o += [f'<line x1="450" y1="24" x2="450" y2="274" {HAIR}/>', t(474, 34, "COURSES & CERTIFICATIONS", 11, METAL, "700", ls=2.2)]
+    for i, (k, who, when) in enumerate(CERTS):
+        y = 62 + i * 21
+        o += [t(474, y, k, 12.5, IVORY, "600"), t(884, y, who, 11.5, CHAMP, anchor="end"), t(960, y, when, 11, MUTED, anchor="end")]
+    o += [f'<line x1="40" y1="292" x2="{W-40}" y2="292" {HAIR}/>', t(40, 318, "B.TECH COURSEWORK", 11, METAL, "700", ls=2.2)]
+    for i, (k, v) in enumerate(COURSEWORK):
+        o += [t(40, 346 + i*24, k, 12.5, IVORY, "600"), t(100, 346 + i*24, v, 12, CHAMP)]
+    return "\n".join(o) + "</svg>"
+
 def main():
     r = fetch(); days, prs, nrepos, stars, langs = r[:5]; star_map = r[5] if len(r) > 5 else {}
     out = lambda n, s: open(os.path.join(OUT, n), "w", encoding="utf-8").write(s)
     out("dashboard.svg", dashboard(days, prs, nrepos, stars, langs))
     for repo, desc in FEATURED:
         out(f"card-{repo}.svg", card(repo, desc, "JavaScript", star_map.get(repo, 0)))
+    out("card-credentials.svg", credentials())  # card-* so the workflow commits it
     print("ok")
 main()
