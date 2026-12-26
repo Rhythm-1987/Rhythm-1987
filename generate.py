@@ -24,19 +24,11 @@ ACHIEVEMENTS = [("Finalist, Biothon 2026", "National-level bio-hackathon · Team
                 ("2nd place, Codon Bingo", "eMUlate 2026, Marwadi University · Feb 2026")]
 # (course, issuer, date)
 CERTS = [("Data Fundamentals", "IBM SkillsBuild", "Nov 2026"),
-         ("Information Technology Fundamentals", "IBM SkillsBuild", "Nov 2026"),
-         ("Introduction to HTML", "Simplilearn SkillUp", "Oct 2026"),
          ("Introduction to Python", "Infosys Springboard", "Oct 2026"),
-         ("Web Development for Beginners", "Simplilearn SkillUp", "Oct 2026"),
          ("The Metagenomics Revolution", "OpenLearn", "Oct 2026"),
-         ("What Do Genes Do?", "OpenLearn", "Oct 2026"),
-         ("What Is the Genome Made Of?", "OpenLearn", "Sep 2026"),
          ("Linux Essentials", "Cisco Networking Academy", "Apr 2026"),
          ("Gemini Certified Student", "Google for Education", "Feb 2026"),
          ("Data Science Mentorship Program", "Launched Global", "")]
-COURSEWORK = [("Sem 1", "Fundamentals of Biology · Biological Databases · Computer Programming (C) · Calculus · Electronics & Instrumentation"),
-              ("Sem 2", "Molecular Biology & rDNA Technology · Analytical Bioinformatics · Bash Scripting · OOP (Java) · Linear Algebra"),
-              ("Sem 3", "Biomolecular Sequence & Structure Analysis · Data Structures · DBMS · Web Technology · Python · Probability & Statistics")]
 # =================================
 
 USER = os.environ.get("USERNAME", "Rhythm-1987")
@@ -171,19 +163,16 @@ def card(repo, desc, lang, stars):
     return "\n".join(o) + "</svg>"
 
 def credentials():
-    W, H = 1000, 412
+    W, H = 1000, 226
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="{SANS}">',
          f'<rect width="{W}" height="{H}" fill="{BG}"/>', t(40, 34, "ACHIEVEMENTS", 11, METAL, "700", ls=2.2)]
     for i, (k, v) in enumerate(ACHIEVEMENTS):
         y = 68 + i * 56
         o += [f'<rect x="40" y="{y-14}" width="3" height="38" fill="{METAL if i%2==0 else GREEN}"/>', t(56, y, k, 16, IVORY, "700"), t(56, y+20, v, 12, CHAMP)]
-    o += [f'<line x1="450" y1="24" x2="450" y2="274" {HAIR}/>', t(474, 34, "COURSES & CERTIFICATIONS", 11, METAL, "700", ls=2.2)]
+    o += [f'<line x1="450" y1="24" x2="450" y2="206" {HAIR}/>', t(474, 34, "COURSES & CERTIFICATIONS", 11, METAL, "700", ls=2.2)]
     for i, (k, who, when) in enumerate(CERTS):
-        y = 62 + i * 21
+        y = 68 + i * 26
         o += [t(474, y, k, 12.5, IVORY, "600"), t(884, y, who, 11.5, CHAMP, anchor="end"), t(960, y, when, 11, MUTED, anchor="end")]
-    o += [f'<line x1="40" y1="292" x2="{W-40}" y2="292" {HAIR}/>', t(40, 318, "B.TECH COURSEWORK", 11, METAL, "700", ls=2.2)]
-    for i, (k, v) in enumerate(COURSEWORK):
-        o += [t(40, 346 + i*24, k, 12.5, IVORY, "600"), t(100, 346 + i*24, v, 12, CHAMP)]
     return "\n".join(o) + "</svg>"
 
 def main():

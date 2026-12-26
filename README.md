@@ -9,11 +9,10 @@
   More: <a href="https://github.com/Rhythm-1987/Library-Management-System-Java">Library-Management-System-Java</a>
 </p>
 
-<img src="./card-credentials.svg" width="100%" alt="Achievements, courses and certifications, and B.Tech coursework from semesters 1 to 3"/>
+<img src="./card-credentials.svg" width="100%" alt="Achievements and certifications"/>
 
 <p align="center">
-  Verify: <a href="https://www.credly.com/badges/5a210cdc-d810-411b-83f9-205f82485b25">Data Fundamentals</a> ·
-  <a href="https://www.credly.com/badges/4cc952ab-03ea-44f5-8dd5-9a2ab2c333bc">Information Technology Fundamentals</a>
+  Verify: <a href="https://www.credly.com/badges/5a210cdc-d810-411b-83f9-205f82485b25">IBM Data Fundamentals</a>
 </p>
 
 <img src="./rhythm-strip.gif" width="100%" alt=""/>
