@@ -5,10 +5,10 @@
 <text x="40" y="62" fill="#f2f6f9" font-weight="700" font-size="50" letter-spacing="-1">Rhythm<tspan dx="12" font-size="15" fill="#7cc4ee" font-weight="600" letter-spacing="0">@Rhythm-1987</tspan></text>
 <text x="42" y="88" font-size="15" fill="#f2f6f9" font-weight="600" text-anchor="start" letter-spacing="0" >B.Tech Bioinformatics Student</text>
 <text x="42" y="110" font-size="12.5" fill="#8b97a5" font-weight="400" text-anchor="start" letter-spacing="0" >Building interactive biology tools and data-driven web apps.</text>
-<text x="540" y="74" font-size="30" fill="#f2f6f9" font-weight="700" text-anchor="start" letter-spacing="0" >132</text>
+<text x="540" y="74" font-size="30" fill="#f2f6f9" font-weight="700" text-anchor="start" letter-spacing="0" >133</text>
 <text x="540" y="94" font-size="10" fill="#8b97a5" font-weight="600" text-anchor="start" letter-spacing="1.8" >CONTRIBS</text>
 <line x1="612" y1="40" x2="612" y2="92" stroke="#ffffff" stroke-opacity=".09"/>
-<text x="626" y="74" font-size="30" fill="#f2f6f9" font-weight="700" text-anchor="start" letter-spacing="0" >0d</text>
+<text x="626" y="74" font-size="30" fill="#f2f6f9" font-weight="700" text-anchor="start" letter-spacing="0" >1d</text>
 <text x="626" y="94" font-size="10" fill="#8b97a5" font-weight="600" text-anchor="start" letter-spacing="1.8" >STREAK</text>
 <line x1="698" y1="40" x2="698" y2="92" stroke="#ffffff" stroke-opacity=".09"/>
 <text x="712" y="74" font-size="30" fill="#f2f6f9" font-weight="700" text-anchor="start" letter-spacing="0" >0</text>
@@ -53,11 +53,11 @@
 <text x="206" y="363.5" font-size="12" fill="#cfe0ee" font-weight="400" text-anchor="start" letter-spacing="0" >Linux · Bash scripting · grep · awk</text>
 <line x1="645" y1="160" x2="645" y2="372" stroke="#ffffff" stroke-opacity=".09"/>
 <text x="668" y="166" font-size="11" fill="#7cc4ee" font-weight="700" text-anchor="start" letter-spacing="2.2" >12-MONTH VELOCITY</text>
-<text x="960" y="166" font-size="10.5" fill="#8b97a5" font-weight="400" text-anchor="end" letter-spacing="0" >24 active days</text>
-<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,245.8 747.6,244.0 C756.5,242.2 765.3,237.8 774.2,233.1 C783.0,228.3 791.9,216.5 800.7,215.7 C809.6,215.0 818.4,225.8 827.3,228.5 C836.1,231.2 845.0,229.6 853.8,232.1 C862.7,234.7 871.5,242.3 880.4,244.0 C889.2,245.7 898.1,242.2 906.9,242.2 C915.8,242.2 924.6,252.4 933.5,244.0 C942.3,235.6 955.6,200.7 960.0,192.0 L960,244 L668,244 Z" fill="url(#a)"/>
-<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,245.8 747.6,244.0 C756.5,242.2 765.3,237.8 774.2,233.1 C783.0,228.3 791.9,216.5 800.7,215.7 C809.6,215.0 818.4,225.8 827.3,228.5 C836.1,231.2 845.0,229.6 853.8,232.1 C862.7,234.7 871.5,242.3 880.4,244.0 C889.2,245.7 898.1,242.2 906.9,242.2 C915.8,242.2 924.6,252.4 933.5,244.0 C942.3,235.6 955.6,200.7 960.0,192.0" fill="none" stroke="#d4ebf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="960" y="166" font-size="10.5" fill="#8b97a5" font-weight="400" text-anchor="end" letter-spacing="0" >25 active days</text>
+<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,245.8 747.6,244.0 C756.5,242.2 765.3,237.9 774.2,233.2 C783.0,228.6 791.9,217.0 800.7,216.2 C809.6,215.5 818.4,226.1 827.3,228.8 C836.1,231.4 845.0,229.8 853.8,232.3 C862.7,234.9 871.5,242.4 880.4,244.0 C889.2,245.6 898.1,242.2 906.9,242.2 C915.8,242.2 924.6,252.4 933.5,244.0 C942.3,235.6 955.6,200.7 960.0,192.0 L960,244 L668,244 Z" fill="url(#a)"/>
+<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,245.8 747.6,244.0 C756.5,242.2 765.3,237.9 774.2,233.2 C783.0,228.6 791.9,217.0 800.7,216.2 C809.6,215.5 818.4,226.1 827.3,228.8 C836.1,231.4 845.0,229.8 853.8,232.3 C862.7,234.9 871.5,242.4 880.4,244.0 C889.2,245.6 898.1,242.2 906.9,242.2 C915.8,242.2 924.6,252.4 933.5,244.0 C942.3,235.6 955.6,200.7 960.0,192.0" fill="none" stroke="#d4ebf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 <circle class="pk" cx="960.0" cy="192.0" r="3" fill="#ffffff" filter="url(#g)"/>
-<text x="960.0" y="182.0" font-size="10.5" fill="#f2f6f9" font-weight="600" text-anchor="middle" letter-spacing="0" >57</text>
+<text x="960.0" y="182.0" font-size="10.5" fill="#f2f6f9" font-weight="600" text-anchor="middle" letter-spacing="0" >58</text>
 <text x="668.0" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="start" letter-spacing="0" >Jan</text>
 <text x="800.7272727272727" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="middle" letter-spacing="0" >Jun</text>
 <text x="960.0" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="end" letter-spacing="0" >Dec</text>
@@ -463,7 +463,7 @@
 <rect class="tw" style="animation-delay:3.11s" x="919.9" y="558.7" width="24.4" height="1.2" rx=".6" fill="#ffffff" fill-opacity=".85"/>
 <rect x="942.2" y="448.0" width="14.4" height="14.4" rx="3" fill="#252d37"/>
 <rect x="942.2" y="465.4" width="14.4" height="14.4" rx="3" fill="#252d37"/>
-<rect x="942.2" y="482.7" width="14.4" height="14.4" rx="3" fill="#252d37"/>
+<rect x="942.2" y="482.7" width="14.4" height="14.4" rx="3" fill="#3f6384"/>
 <text x="811" y="414" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="end" letter-spacing="0" >Less</text>
 <rect x="819" y="404" width="12" height="12" rx="3" fill="#252d37"/>
 <rect x="836" y="404" width="12" height="12" rx="3" fill="#3f6384"/>
