@@ -23,7 +23,8 @@ ACHIEVEMENTS = [("Finalist, Biothon 2026", "National-level bio-hackathon · Team
                 ("1st place, Out of the Box", "eMUlate 2026, Marwadi University · Feb 2026"),
                 ("2nd place, Codon Bingo", "eMUlate 2026, Marwadi University · Feb 2026")]
 # (course, issuer, date)
-CERTS = [("Data Fundamentals", "IBM SkillsBuild", "Nov 2026"),
+CERTS = [("Foundations of R Software · Elite", "NPTEL, IIT Kanpur", "Oct 2026"),
+         ("Data Fundamentals", "IBM SkillsBuild", "Nov 2026"),
          ("Introduction to Python", "Infosys Springboard", "Oct 2026"),
          ("The Metagenomics Revolution", "OpenLearn", "Oct 2026"),
          ("Linux Essentials", "Cisco Networking Academy", "Apr 2026"),
@@ -163,13 +164,13 @@ def card(repo, desc, lang, stars):
     return "\n".join(o) + "</svg>"
 
 def credentials():
-    W, H = 1000, 226
+    W, H = 1000, 252
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="{SANS}">',
          f'<rect width="{W}" height="{H}" fill="{BG}"/>', t(40, 34, "ACHIEVEMENTS", 11, METAL, "700", ls=2.2)]
     for i, (k, v) in enumerate(ACHIEVEMENTS):
         y = 68 + i * 56
         o += [f'<rect x="40" y="{y-14}" width="3" height="38" fill="{METAL if i%2==0 else GREEN}"/>', t(56, y, k, 16, IVORY, "700"), t(56, y+20, v, 12, CHAMP)]
-    o += [f'<line x1="450" y1="24" x2="450" y2="206" {HAIR}/>', t(474, 34, "COURSES & CERTIFICATIONS", 11, METAL, "700", ls=2.2)]
+    o += [f'<line x1="450" y1="24" x2="450" y2="232" {HAIR}/>', t(474, 34, "COURSES & CERTIFICATIONS", 11, METAL, "700", ls=2.2)]
     for i, (k, who, when) in enumerate(CERTS):
         y = 68 + i * 26
         o += [t(474, y, k, 12.5, IVORY, "600"), t(884, y, who, 11.5, CHAMP, anchor="end"), t(960, y, when, 11, MUTED, anchor="end")]
