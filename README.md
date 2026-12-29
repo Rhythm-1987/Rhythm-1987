@@ -12,8 +12,4 @@
 
 <img src="./card-credentials.svg" width="100%" alt="Achievements and certifications"/>
 
-<p align="center">
-  Verify: <a href="https://www.credly.com/badges/5a210cdc-d810-411b-83f9-205f82485b25">IBM Data Fundamentals</a>
-</p>
-
 <img src="./rhythm-strip.gif" width="100%" alt=""/>
