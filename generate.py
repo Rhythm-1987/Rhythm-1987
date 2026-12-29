@@ -18,7 +18,8 @@ SKILLS = [("Programming", "Python · R · C · Java · JavaScript · Bash"),
           ("Linux & Shell", "Linux · Bash scripting · grep · awk")]
 # public repos only: (repo, short description)
 FEATURED = [("cell-city", "Interactive educational visualization of cellular functions and biological information flow."),
-            ("CogniTrack", "Five short cognitive tasks scored into an explainable dashboard, built with Flask. Biothon 2026 finalist.")]
+            ("CogniTrack", "Five short cognitive tasks scored into an explainable dashboard, built with Flask. Biothon 2026 finalist."),
+            ("Ai-Learning-Assistant", "Turns any topic into a study pack with a summary, roadmap, flashcards and quiz, built with Streamlit.")]
 ACHIEVEMENTS = [("Finalist, Biothon 2026", "National-level bio-hackathon · Team CogniTrack · Jul 2026"),
                 ("1st place, Out of the Box", "eMUlate 2026, Marwadi University · Feb 2026"),
                 ("2nd place, Codon Bingo", "eMUlate 2026, Marwadi University · Feb 2026")]
@@ -62,7 +63,7 @@ def fetch():
     for r in repos:
         for e in r["languages"]["edges"]: langs[e["node"]["name"]] = langs.get(e["node"]["name"], 0) + e["size"]
     return days, cc["totalPullRequestContributions"], u["repositories"]["totalCount"], sum(r["stargazerCount"] for r in repos), langs, \
-           {r["name"]: r["stargazerCount"] for r in repos}
+           {r["name"]: (next((e["node"]["name"] for e in r["languages"]["edges"]), ""), r["stargazerCount"]) for r in repos}
 
 def streak(days):
     today = dt.date.today(); m = dict(days); d = today if m.get(today, 0) else today - dt.timedelta(1); n = 0
@@ -177,11 +178,11 @@ def credentials():
     return "\n".join(o) + "</svg>"
 
 def main():
-    r = fetch(); days, prs, nrepos, stars, langs = r[:5]; star_map = r[5] if len(r) > 5 else {}
+    r = fetch(); days, prs, nrepos, stars, langs = r[:5]; info = r[5] if len(r) > 5 else {}
     out = lambda n, s: open(os.path.join(OUT, n), "w", encoding="utf-8").write(s)
     out("dashboard.svg", dashboard(days, prs, nrepos, stars, langs))
     for repo, desc in FEATURED:
-        out(f"card-{repo}.svg", card(repo, desc, "JavaScript", star_map.get(repo, 0)))
+        out(f"card-{repo}.svg", card(repo, desc, *info.get(repo, ("", 0))))
     out("card-credentials.svg", credentials())  # card-* so the workflow commits it
     print("ok")
 main()

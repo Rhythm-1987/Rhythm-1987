@@ -4,6 +4,7 @@
 
 <a href="https://github.com/Rhythm-1987/cell-city"><img src="./card-cell-city.svg" width="100%" alt="cell-city"/></a>
 <a href="https://github.com/Rhythm-1987/CogniTrack"><img src="./card-CogniTrack.svg" width="100%" alt="CogniTrack"/></a>
+<a href="https://github.com/Rhythm-1987/Ai-Learning-Assistant"><img src="./card-Ai-Learning-Assistant.svg" width="100%" alt="AI Learning Assistant"/></a>
 
 <p align="center">
   More: <a href="https://github.com/Rhythm-1987/Library-Management-System-Java">Library-Management-System-Java</a>
