@@ -54,13 +54,13 @@
 <line x1="645" y1="160" x2="645" y2="372" stroke="#ffffff" stroke-opacity=".09"/>
 <text x="668" y="166" font-size="11" fill="#7cc4ee" font-weight="700" text-anchor="start" letter-spacing="2.2" >12-MONTH VELOCITY</text>
 <text x="960" y="166" font-size="10.5" fill="#8b97a5" font-weight="400" text-anchor="end" letter-spacing="0" >25 active days</text>
-<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,245.6 747.6,244.0 C756.5,242.4 765.3,239.8 774.2,234.2 C783.0,228.7 791.9,211.9 800.7,210.4 C809.6,209.0 818.4,222.3 827.3,225.6 C836.1,228.8 845.0,226.8 853.8,229.9 C862.7,233.0 871.5,242.0 880.4,244.0 C889.2,246.0 898.1,241.8 906.9,241.8 C915.8,241.8 924.6,252.3 933.5,244.0 C942.3,235.7 955.6,200.7 960.0,192.0 L960,244 L668,244 Z" fill="url(#a)"/>
-<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,244.0 721.1,244.0 C729.9,244.0 738.8,245.6 747.6,244.0 C756.5,242.4 765.3,239.8 774.2,234.2 C783.0,228.7 791.9,211.9 800.7,210.4 C809.6,209.0 818.4,222.3 827.3,225.6 C836.1,228.8 845.0,226.8 853.8,229.9 C862.7,233.0 871.5,242.0 880.4,244.0 C889.2,246.0 898.1,241.8 906.9,241.8 C915.8,241.8 924.6,252.3 933.5,244.0 C942.3,235.7 955.6,200.7 960.0,192.0" fill="none" stroke="#d4ebf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle class="pk" cx="960.0" cy="192.0" r="3" fill="#ffffff" filter="url(#g)"/>
-<text x="960.0" y="182.0" font-size="10.5" fill="#f2f6f9" font-weight="600" text-anchor="middle" letter-spacing="0" >48</text>
-<text x="668.0" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="start" letter-spacing="0" >Jan</text>
-<text x="800.7272727272727" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="middle" letter-spacing="0" >Jun</text>
-<text x="960.0" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="end" letter-spacing="0" >Dec</text>
+<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,245.6 721.1,244.0 C729.9,242.4 738.8,239.8 747.6,234.2 C756.5,228.7 765.3,211.9 774.2,210.4 C783.0,209.0 791.9,222.3 800.7,225.6 C809.6,228.8 818.4,226.8 827.3,229.9 C836.1,233.0 845.0,242.0 853.8,244.0 C862.7,246.0 871.5,241.8 880.4,241.8 C889.2,241.8 898.1,252.3 906.9,244.0 C915.8,235.7 924.6,192.0 933.5,192.0 C942.3,192.0 955.6,235.3 960.0,244.0 L960,244 L668,244 Z" fill="url(#a)"/>
+<path d="M668.0,244.0 C672.4,244.0 685.7,244.0 694.5,244.0 C703.4,244.0 712.2,245.6 721.1,244.0 C729.9,242.4 738.8,239.8 747.6,234.2 C756.5,228.7 765.3,211.9 774.2,210.4 C783.0,209.0 791.9,222.3 800.7,225.6 C809.6,228.8 818.4,226.8 827.3,229.9 C836.1,233.0 845.0,242.0 853.8,244.0 C862.7,246.0 871.5,241.8 880.4,241.8 C889.2,241.8 898.1,252.3 906.9,244.0 C915.8,235.7 924.6,192.0 933.5,192.0 C942.3,192.0 955.6,235.3 960.0,244.0" fill="none" stroke="#d4ebf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="pk" cx="933.5" cy="192.0" r="3" fill="#ffffff" filter="url(#g)"/>
+<text x="933.4545454545455" y="182.0" font-size="10.5" fill="#f2f6f9" font-weight="600" text-anchor="middle" letter-spacing="0" >48</text>
+<text x="668.0" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="start" letter-spacing="0" >Feb</text>
+<text x="800.7272727272727" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="middle" letter-spacing="0" >Jul</text>
+<text x="960.0" y="260" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="end" letter-spacing="0" >Jan</text>
 <text x="668" y="296" font-size="11" fill="#7cc4ee" font-weight="700" text-anchor="start" letter-spacing="2.2" >CODE COMPOSITION</text>
 <rect x="668.0" y="306" width="132.2" height="8" rx="2" fill="#6ec0ee"/>
 <rect x="802.2" y="306" width="65.3" height="8" rx="2" fill="#cde6f5"/>
@@ -466,6 +466,7 @@
 <rect x="942.2" y="482.7" width="14.4" height="14.4" rx="3" fill="#5aa6dc" class="tw" style="animation-delay:1.02s"/>
 <rect x="942.2" y="500.1" width="14.4" height="14.4" rx="3" fill="#252d37"/>
 <rect x="942.2" y="517.4" width="14.4" height="14.4" rx="3" fill="#252d37"/>
+<rect x="942.2" y="534.8" width="14.4" height="14.4" rx="3" fill="#252d37"/>
 <text x="811" y="414" font-size="10" fill="#8b97a5" font-weight="400" text-anchor="end" letter-spacing="0" >Less</text>
 <rect x="819" y="404" width="12" height="12" rx="3" fill="#252d37"/>
 <rect x="836" y="404" width="12" height="12" rx="3" fill="#3f6384"/>
